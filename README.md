@@ -18,6 +18,9 @@ Dall'[ultima release](https://github.com/grottaDevs/GrottaCord-releases/releases
 - **macOS**: `Grottacord-macos.zip`. Sposta l'app in Applicazioni. È firmata
   ma non notarizzata: la prima volta aprila da *Impostazioni di sistema >
   Privacy e sicurezza > Apri comunque*.
+- **Android**: scarica `Grottacord-android-arm64.apk` sul telefono e aprilo.
+  La prima volta Android chiede di consentire al browser di installare app.
+  Serve Android 7 o successivo, su un telefono a 64 bit (arm64).
 
 Per collegarti serve l'indirizzo di un server Grottacord, che ti dà chi lo
 ospita.
@@ -30,4 +33,6 @@ sia quella che GitHub ha calcolato quando è stato caricato. Su Windows la
 copia installata scarica e lancia il setup nuovo; quella portable si
 sostituisce da sola, quindi deve stare in una cartella dove può scrivere (non
 in Programmi). Su macOS deve stare in Applicazioni, non aperta direttamente
-dai Download.
+dai Download. Su Android, al primo aggiornamento il telefono chiede di
+consentire a Grottacord di installare app; da sola non scarica niente con i
+dati mobili.
